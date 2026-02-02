@@ -1,0 +1,13 @@
+Kimayong, Princess Joy D.
+DMMMSU MLUC
+
+	My approch was to the main flex container to create a layout which displayed the left panel and the right panel in adjacent positions. 
+I set the left panel to 100px (1 inch) and the right to 220px (2 inches). The top-bar and main-content sections became flex 
+containers so I could achieve horizontal pairing for boxes 1-2 and 3-4. The project concluded with a red footer which 
+I positioned at the bottom by adding a large top margin.
+
+	The hardest part is my boxes began as vertical stacks which occupied the entire space. The right panel sections required "display: flex"
+because I needed to control their display through separate sections. I applied "flex-grow: 1" to enable the partner boxes to expand across 
+their entire row space.
+
+	Time to Complete: 2-3hrs

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+
+<head>
+    <title>Welcome to My Portfolio</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Welcome to My Portfolio</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About Me</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
+            <img src="grad.jpeg" alt="graduation picture" width="100">
+            <p>
+                Hello! I am a student learning web development. I enjoy taking complex
+                problems and turning them into simple and beautiful interface designs.
+                I am currently focusing on mastering the fundamentals of HTML.
+            </p>
+        </section>
+
+        <hr>
+
+        <section id="projects">
+            <h2>My Projects</h2>
+            <table>
+                <tr>
+                    <th>Project Name</th>
+                    <th>Description</th>
+                    <th>Year</th>
+                </tr>
+                <tr>
+                    <td>UNAScan: Applying Deep Learning for Early Detection of Sugarcane Leaves Diseases for Basi
+                        Production in Naguilian, La Union.</td>
+                    <td>Developed a deep learning model to detect sugarcane leaf diseases early, improving production
+                        efficiency in Naguilian, La Union.</td>
+                    <td>2025</td>
+                </tr>
+                <tr>
+                    <td>Shorething E-commerce</td>
+                    <td>A sustainable brand page highlighting a mission to transform ocean pollution into stylish
+                        products through upcycled materials and conscious living.</td>
+                    <td>2024</td>
+                </tr>
+            </table>
+
+
+        </section>
+
+        <hr>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <form action="/submit_form" method="POST">
+                <label for="full-name">Full Name:</label><br>
+                <input type="text" id="full-name" name="full-name"><br><br>
+
+                <label for="email">Email Address:</label><br>
+                <input type="email" id="email" name="email"><br>
+
+                <p>How did you hear about this portfolio?</p>
+                <input type="radio" id="friend" name="source" value="friend">
+                <label for="friend">Friend</label><br>
+                <input type="radio" id="social" name="source" value="social">
+                <label for="social">Social Media</label><br>
+                <input type="radio" id="search" name="source" value="search">
+                <label for="search">Search Engine</label><br>
+                <input type="radio" id="other" name="source" value="other">
+                <label for="other">Other</label>
+
+                <p>Skills/Interests:</p>
+                <input type="checkbox" id="web-dev" name="skills" value="web-dev">
+                <label for="web-dev">Web Development</label><br>
+                <input type="checkbox" id="design" name="skills" value="design">
+                <label for="design">Design</label><br>
+                <input type="checkbox" id="photography" name="skills" value="photography">
+                <label for="photography">Photography</label><br><br>
+
+                <label for="comments">Comments or messages:</label><br>
+                <textarea id="comments" name="comments"></textarea><br><br>
+
+                <input type="submit" value="Submit">
+            </form>
+        </section>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>© PJ Kimayong 2026</p>
+    </footer>
+
+</body>
+
+</html>

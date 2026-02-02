@@ -1,0 +1,38 @@
+<h1>Survey Form</h1>
+
+<form action="/submit_form" method="POST">
+    <label for="name">Full Name:</label><br>
+    <input type="text" id="name" name="name"><br><br>
+
+    <label for="email">Email Address:</label><br>
+    <input type="email" id="email" name="email"><br>
+
+    <p>How satisfied are you with our service?</p>
+    <input type="radio" id="very-satisfied" name="satisfaction" value="very-satisfied">
+    <label for="very-satisfied">Very Satisfied</label><br>
+    <input type="radio" id="satisfied" name="satisfaction" value="satisfied">
+    <label for="satisfied">Satisfied</label><br>
+    <input type="radio" id="unsatisfied" name="satisfaction" value="unsatisfied">
+    <label for="unsatisfied">Unsatisfied</label>
+
+    <p>What features do you value most?</p>
+    <input type="checkbox" id="ease" name="features" value="ease">
+    <label for="ease">Ease of use</label><br>
+    <input type="checkbox" id="design" name="features" value="design">
+    <label for="design">Design</label><br>
+    <input type="checkbox" id="support" name="features" value="support">
+    <label for="support">Customer Support</label><br><br>
+
+    <label for="role">What best describes you?</label><br>
+    <select id="role" name="role">
+        <option value="student">Student</option>
+        <option value="professional">Professional</option>
+        <option value="hobbyist">Hobbyist</option>
+        <option value="other">Other</option>
+    </select><br><br>
+
+    <label for="message">Additional Feedback:</label><br>
+    <textarea id="message" name="message"></textarea><br><br>
+
+    <input type="submit" value="Submit">
+</form>

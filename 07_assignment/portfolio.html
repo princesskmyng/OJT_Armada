@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Welcome to My Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>Welcome to My Portfolio</h1>
+        <nav>
+            <a href="#about">About Me</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
+            <img src="img.jpg" alt="graduation picture" width="200">
+            <p>
+                Hello! I am Princess Joy Kimayong from Don Mariano Marcos Memorial State University - Mid La Union
+                Campus.
+            </p>
+        </section>
+
+        <section id="projects">
+            <h2>My Projects</h2>
+            <table>
+                <tr>
+                    <th>Project Name</th>
+                    <th>Description</th>
+                    <th>Year</th>
+                </tr>
+                <tr>
+                    <td>UNAScan: Sugarcane Diseases Detection</td>
+                    <td>Developed a deep learning model for early detection of sugarcane leaf diseases.</td>
+                    <td>2025</td>
+                </tr>
+                <tr>
+                    <td>Shorething E-commerce</td>
+                    <td>A sustainable website transforming ocean pollution into stylish products.</td>
+                    <td>2024</td>
+                </tr>
+                <tr>
+                    <td>Student Residence Monitoring</td>
+                    <td>A system to monitor and manage student residences.</td>
+                    <td>2024</td>
+                </tr>
+                <tr>
+                    <td>Tenant Payment Tracker</td>
+                    <td>A system to monitor and manage tenant payments, ensuring timely tracking of rent and fees.</td>
+                    <td>2024</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <form action="/submit_form" method="POST">
+                <label for="full-name">Full Name:</label>
+                <input type="text" id="full-name" name="full-name">
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email">
+
+                <p>How did you hear about this portfolio?</p>
+                <input type="radio" id="friend" name="source" value="friend">
+                <label for="friend">Friend</label>
+
+                <input type="radio" id="social" name="source" value="social">
+                <label for="social">Social Media</label>
+
+                <input type="radio" id="search" name="source" value="search">
+                <label for="search">Search Engine</label>
+
+                <p>Skills/Interests:</p>
+                <input type="checkbox" id="web-dev" name="skills" value="web-dev">
+                <label for="web-dev">Web Development</label>
+
+                <input type="checkbox" id="design" name="skills" value="design">
+                <label for="design">Design</label>
+
+                <input type="checkbox" id="photography" name="skills" value="photography">
+                <label for="photography">Photography</label>
+
+                <label for="comments">Comments or messages:</label>
+                <textarea id="comments" name="comments"></textarea>
+
+                <input type="submit" value="Submit">
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© PJ Kimayong 2026</p>
+    </footer>
+</body>
+
+</html>
